@@ -1,0 +1,4 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": { "namespace": "android_app", "package_name": "ar.akumaclean.tienda", "sha256_cert_fingerprints": ["7B:BA:C3:03:43:30:24:15:E4:C7:80:42:07:9C:23:89:37:BD:78:14:B2:0B:D8:D6:7E:BC:C4:96:2F:EE:C1:79"] }
+}]
